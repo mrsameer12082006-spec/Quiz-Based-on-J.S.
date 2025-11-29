@@ -1,9 +1,11 @@
-📘 JavaScript Console Quiz Game (HTML + JS Version)
+### 📘 JavaScript Console Quiz Game (HTML + JS Version)
 
 This project is a simple JavaScript quiz game that runs using prompt() and alert(), but is triggered through an HTML button instead of starting automatically.
 It demonstrates the use of core JavaScript concepts such as arrays, loops, conditionals, functions, input handling, and external JS linking.
 
-🚀 Features
+---
+
+### 🚀 Features
 
 Quiz runs inside browser prompts and alerts
 
@@ -17,14 +19,19 @@ Clean separation of HTML and JavaScript (external JS file)
 
 Organized data using an array of question–answer objects
 
-📂 Project Structure
+
+---
+
+### 📂 Project Structure
 Quiz-Game/
 │
 ├── index.html     # Contains the Start Quiz button and links the JS file
 ├── script.js      # Contains the quiz logic
 └── README.md      # Documentation
 
-📝 How to Run the Project
+---
+
+### 📝 How to Run the Project
 
 Open index.html in any browser
 
@@ -36,7 +43,9 @@ Receive instant feedback after every answer
 
 View your final score in a final alert box
 
-🎯 Learning Objectives
+----
+
+### 🎯 Learning Objectives
 
 By building this project, you practice:
 
@@ -62,5 +71,7 @@ Using conditionals (if-else) to check correctness
 
 Connecting JavaScript to HTML using <script src="">
 
-💡 Author
+---
+
+### 💡 Author
 Sameer Mishra
